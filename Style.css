@@ -1,0 +1,757 @@
+/*FORMATAÇÕES GENERICAS*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Define o estilo geral da página */
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 80px;
+    font-family: 'Roboto';
+    background-image: url(Imagens/Background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Configurações básicas do html */
+html {
+    scroll-behavior: smooth;
+    overscroll-behavior: none;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho fixo no topo */
+header {
+    height: 40px;
+    padding: 15px 30px;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(8px);
+    color: white;
+    z-index: 1000;
+}
+
+
+/* Espaçamento do menu */
+nav {
+    margin-right: 15px;
+    padding: 20px;
+}
+
+
+/* Itens do menu */
+header li {
+    list-style: none;
+    display: inline-block;
+    padding: 10px;
+    color: white;
+
+}
+
+/* Itens do menu */
+a {
+    text-decoration: none;
+    color: #FFFF;
+}
+
+/* Títulos principais */
+h2 {
+    padding-top: 20px;
+    font-size: 45px;
+    color: white;
+    text-align: center;
+
+}
+
+/* Parágrafos */
+p {
+    color: #FFFF;
+    font-size: 16px;
+    
+
+}
+
+/* Cada seção da página */
+section {
+    scroll-margin-top: 50px; /* evita que o título fique escondido ao clicar no menu */
+    min-height: calc(100vh - 80px);
+    padding-top: 120px; /* aumenta o espaço acima do título */
+    max-width: 920px;
+    padding: 20px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilo para o link ativo do menu */
+.menu li a.active {
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    border-radius: 8px;
+    padding: 4px 8px;
+    transition: all 0.3s ease;
+    /* suavidade na transição */
+    animation: selectPulse 0.3s ease;
+    /* animação ao clicar */
+}
+
+/* Animação do clique no menu */
+@keyframes selectPulse {
+    0% {
+        transform: scale(0.95);
+        opacity: 0.7;
+    }
+
+    60% {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Título principal com nome */
+#nomeTitulo {
+    margin-left: 50px;
+    padding: 60px;
+    text-align: center;
+    font-size: 25px;
+    color: #FFFF;
+
+}
+
+/* Seção inicial */
+#inicio {
+    margin: 10px;
+    padding: 20px;
+}
+
+/* Foto redonda */
+#fotoInicio {
+    width: 350px;
+    height: auto;
+    border-radius: 100%;
+}
+
+/* Frase abaixo da foto */
+#fraseEspecial {
+    font-size: 18px;
+    color: #FFFF;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Lista de ícones  */
+#iconList {
+    padding: 20px;
+    list-style: none;
+    display: inline-block;
+    color: white;
+}
+
+/* Espaçamento entre ícones */
+#iconList li{
+    margin: 10px;
+}
+
+/* Animação dos ícones */
+.iconAnimation {
+    display: inline-block;
+    /* garante que o transform funcione bem */
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+/* Faz o ícone “pular” ao passar o mouse */
+.iconAnimation:hover {
+    animation: bounce 0.6s ease;
+}
+
+/* animação de pulo */
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    30% {
+        transform: translateY(-10px);
+    }
+
+    50% {
+        transform: translateY(0);
+    }
+
+    70% {
+        transform: translateY(-5px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Estilo “vidro” usado em vários boxes */
+.box-glass {
+    background: rgba(255, 255, 255, 0.1);
+    /* Fundo transparente */
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 850px;
+    color: #fff;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(12px);
+    /* Efeito vidro */
+    -webkit-backdrop-filter: blur(12px);
+    /* Safari */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Título dentro do box */
+.box-glass h2 {
+    text-align: left;
+    font-size: 22px;        
+    margin-top: -25px;
+    margin-bottom: 5px;
+    padding-bottom: 20px;
+    padding-left: 10px;
+    color: #fff;
+}
+
+.box-glass p {
+    margin: 10x;
+    padding: 8px
+
+}
+
+/* Imagem dentro do box */
+.box-glass img {
+    border-radius: 15px;
+    width: 250px;
+    height: auto;
+}
+
+.box-glass li{
+    margin: 5px 30px;
+    padding: 0   10px;
+    list-style: none;
+    width: 80%;
+    height: 35px;
+    max-width: none;
+
+}
+
+/* Container dos cursos */
+#Formacao > .box-glass {
+    display: flex;         
+    flex-wrap: wrap;       
+    gap: 20px;             
+    justify-content: center; 
+}
+
+/* Cada box de curso individual */
+#Formacao > .box-glass > .box-glass {
+    flex: 1 1 300px;      
+    max-width: 400px;      
+    height: 380px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.img-link {
+    position: relative; 
+    display: inline-block;
+    overflow: hidden;      
+    border-radius: 15px;   
+}
+
+.img-link img {
+    display: block;
+    width: 250px;
+    height: auto;
+    transition: transform 0.4s ease;  
+}
+
+/* Overlay escuro */
+.img-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;                  
+    background: rgba(0,0,0,0.5); 
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+/* Efeito no hover */
+.img-link:hover img {
+    transform: scale(1.1);  
+}
+
+.img-link:hover::after {
+    opacity: 1;              
+}
+
+/* Cada box de curso */
+#Formacao > .box-glass > .box-glass {
+    flex: 1 1 300px;
+    max-width: 400px;
+    height: 400px;
+    box-sizing: border-box;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Efeito hover (igual ao da faculdade) */
+#Formacao > .box-glass > .box-glass:hover {
+    transform: translateY(-6px); /* flutua pra cima */
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.45);
+    z-index: 5;
+}
+
+
+/* ===== Box Faculdade em formato de Banner ===== */
+.box-glass-facu {
+    max-width: 900px;
+    height: 500px;
+    margin: 2rem auto;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    overflow: hidden; 
+    color: #fff;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box-glass-facu:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.45);
+}
+
+/* Imagem estilo banner largo */
+.box-glass-facu img {
+    width: 100%;
+    height: 180px;            
+    object-fit: cover;        
+    display: block;
+    border-radius: 0;
+}
+
+/* Conteúdo */
+.box-glass-facu h3 {
+    font-size: 1.6rem;
+    margin: 1rem;
+    text-align: center;
+    color: #fff;
+}
+
+
+.box-glass-facu ul {
+    list-style: none;
+    padding: 0 1.5rem 1.5rem;
+    margin: 0;
+    text-align: left;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #f1f1f1;
+}
+
+.box-glass-facu ul li {
+    margin-bottom: 0.6rem;
+}
+
+.box-glass-Certif{
+    background: rgba(255, 255, 255, 0.038);
+    /* Fundo transparente */
+    border-radius: 20px;
+    padding: 15px;
+    margin-top: 15px;
+    max-width: 850px;
+    color: #fff;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(12px);
+    /* Efeito vidro */
+    -webkit-backdrop-filter: blur(12px);
+    /* Safari */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.box-glass-CertifJava{
+    background: rgba(255, 255, 255, 0.038);
+    /* Fundo transparente */
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 38px;
+    max-width: 850px;
+    color: #fff;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(12px);
+    /* Efeito vidro */
+    -webkit-backdrop-filter: blur(12px);
+    /* Safari */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.box-glass-Certif {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.15); 
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.box-glass-Certif:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.2);
+}
+
+.box-glass-Certif::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-25deg);
+  opacity: 0.8;
+}
+
+@keyframes shine {
+  0% {
+    left: -50%;
+  }
+  100% {
+    left: 120%;
+  }
+}
+
+.box-glass-Certif::before {
+  animation: shine 2s infinite linear; 
+}
+
+.box-glass-CertifJava {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.15); 
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.box-glass-CertifJava:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.2);
+}
+
+.box-glass-CertifJava::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-25deg);
+  opacity: 0.8;
+}
+
+@keyframes shine {
+  0% {
+    left: -50%;
+  }
+  100% {
+    left: 120%;
+  }
+}
+
+.box-glass-CertifJava::before {
+  animation: shine 2s infinite linear; 
+}
+
+/* ====== ALERTA DE CERTIFICADOS ====== */
+#certificado-alert  {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(4px);
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: 2000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+#certificado-alert.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.alert-content {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
+    padding: 35px 50px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    animation: popIn 0.6s ease;
+    backdrop-filter: blur(10px);
+    position: relative;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+}
+
+.alert-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+    animation: blinkRed 2s infinite ease-in-out;
+}
+
+/* Animação de entrada */
+@keyframes popIn {
+    0% {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    60% {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Brilho pulsante do ícone ⚠ */
+@keyframes blinkRed {
+    0%, 100% {
+        text-shadow: 0 0 8px rgba(255, 0, 0, 0.6);
+        color: #ff4747;
+    }
+    50% {
+        text-shadow: 0 0 25px rgba(255, 0, 0, 0.9);
+        color: #ff0000;
+    }
+}
+
+
+.certificado-alert {
+    position: absolute;
+    inset: 0; 
+    background: rgba(0, 0, 0, 0.55); 
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px; 
+    font-size: 16px;
+    text-align: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+    z-index: 10;
+}
+
+.certificado-alert.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Centraliza o conteúdo interno */
+.alert-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 50%;
+}
+
+.alert-icon {
+    font-size: 24px;
+}
+
+#Formacao > .box-glass > .box-glass {
+    position: relative;
+    overflow: hidden; 
+    
+}
+
+.box-glass-contact li{
+    margin: 15px 10px;
+    padding: 7px;
+    width: 100px;
+    height: auto;
+    text-align: center;
+    list-style: none;
+    display: inline-block;
+    justify-content: center;
+    color: white;
+}
+
+/* Container de contatos */
+.box-glass-contact {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    margin-top: 15px;
+    padding: 15px;
+    width: 690px;
+    height: 70px;
+    color: #fff;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    text-align: center;
+}
+
+/* Cada botão/link individual */
+.contact-item {
+    display: inline-block;
+    margin: 12px;
+    padding: 12px 20px;
+    width: 10px;
+    text-align: center;
+    list-style: none;
+    color: white;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+/* Links dentro dos itens */
+.contact-item a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Animação de hover */
+.contact-item:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.45);
+    background: rgba(255, 255, 255, 0.15);
+    cursor: pointer;
+}
+
+.contact-item a {
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.contact-item svg {
+    flex-shrink: 0; 
+}
+
+/* ===== CONTAINER DOS PROJETOS ===== */
+#projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 25px;                             
+    justify-content: center;
+    align-items: stretch;
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+/* ===== BOX DE CADA PROJETO ===== */
+.projects {
+    background: rgba(255, 255, 255, 0.08); 
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    backdrop-filter: blur(8px); /* efeito glass */
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.projects:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.45);
+}
+
+/* ===== IMAGEM DO PROJETO ===== */
+.projects img {
+    width: 100%;
+    height: 160px;           
+    object-fit: cover;
+    display: block;
+}
+
+/* ===== TEXTO DENTRO DO BOX ===== */
+.projects .info {
+    padding: 15px 20px;
+}
+
+.projects .info h3 {
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.projects .info p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* ===== TÍTULO DA SEÇÃO ===== */
+#Projeto h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}

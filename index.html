@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio</title>
+    <!--Link do arquivo CSS-->
+    <link rel="stylesheet" href="Style.css">
+    <!--Ícone do site-->
+    <link rel="icon" href="Imagens/Iconsite.png">
+</head>
+
+<body>
+    <!--Cabeçalho com nome e menu-->
+    <header>
+        <h2 id="nomeTitulo">Gabriel Sousa</h2>
+        <nav class="menu">
+            <ul>
+                <!--Links do menu que levam para as seções-->
+                <li><a href="#Inicio" class="active">Inicio</a></li>
+                <li><a href="#Sobre">Sobre</a></li>
+                <li><a href="#Formacao">Formação</a></li>
+                <li><a href="#Contato">Contato</a></li>
+                <li><a href="#Projeto">Projeto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--Seção inicial-->
+    <section id="Inicio">
+        <!--Foto principal-->
+        <img id="fotoInicio" src="Imagens/EU.jpg" alt="Foto-eu">
+        <h2>Olá, sou Gabriel!</h2>
+        <!-- Aqui aparece a frase que muda com o tempo -->
+        <p id="fraseEspecial"></p>
+
+        <!-- Ícones decorativos -->
+        <ul id="iconList">
+            <!-- Ícone 1 -->
+            <li class="iconAnimation"><svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960"
+                    width="40px" fill="#EFEFEF">
+                    <path
+                        d="m98-537 168-168q14-14 33-20t39-2l77 14q-55 62-89 117.5T263-466L98-537Zm202 89q27-73 68-137.5T461-702q88-88 201-131.5T873-860q17 98-26 211T716-448q-52 52-117 93t-138 68L300-448Zm286-125q20 20 49.5 20t49.5-20q20-20 20-49.5T685-672q-20-20-49.5-20T586-672q-20 20-20 49.5t20 49.5ZM551-85l-72-165q74-29 129.5-63T726-402l14 77q4 20-2 39.5T718-252L551-85ZM162-318q35-35 85-35.5t85 34.5q35 35 35 85t-35 85q-26 26-81 43T87-74q15-109 32-163.5t43-80.5Z" />
+
+                    <!-- Ícone 2 -->
+                </svg></li>
+            <li class="iconAnimation"><svg xmlns="http://www.w3.org/2000/svg" width="37" height="37" fill="currentColor"
+                    class="bi bi-cup-hot-fill" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M.5 6a.5.5 0 0 0-.488.608l1.652 7.434A2.5 2.5 0 0 0 4.104 16h5.792a2.5 2.5 0 0 0 2.44-1.958l.131-.59a3 3 0 0 0 1.3-5.854l.221-.99A.5.5 0 0 0 13.5 6zM13 12.5a2 2 0 0 1-.316-.025l.867-3.898A2.001 2.001 0 0 1 13 12.5" />
+                    <path
+                        d="m4.4.8-.003.004-.014.019a4 4 0 0 0-.204.31 2 2 0 0 0-.141.267c-.026.06-.034.092-.037.103v.004a.6.6 0 0 0 .091.248c.075.133.178.272.308.445l.01.012c.118.158.26.347.37.543.112.2.22.455.22.745 0 .188-.065.368-.119.494a3 3 0 0 1-.202.388 5 5 0 0 1-.253.382l-.018.025-.005.008-.002.002A.5.5 0 0 1 3.6 4.2l.003-.004.014-.019a4 4 0 0 0 .204-.31 2 2 0 0 0 .141-.267c.026-.06.034-.092.037-.103a.6.6 0 0 0-.09-.252A4 4 0 0 0 3.6 2.8l-.01-.012a5 5 0 0 1-.37-.543A1.53 1.53 0 0 1 3 1.5c0-.188.065-.368.119-.494.059-.138.134-.274.202-.388a6 6 0 0 1 .253-.382l.025-.035A.5.5 0 0 1 4.4.8m3 0-.003.004-.014.019a4 4 0 0 0-.204.31 2 2 0 0 0-.141.267c-.026.06-.034.092-.037.103v.004a.6.6 0 0 0 .091.248c.075.133.178.272.308.445l.01.012c.118.158.26.347.37.543.112.2.22.455.22.745 0 .188-.065.368-.119.494a3 3 0 0 1-.202.388 5 5 0 0 1-.253.382l-.018.025-.005.008-.002.002A.5.5 0 0 1 6.6 4.2l.003-.004.014-.019a4 4 0 0 0 .204-.31 2 2 0 0 0 .141-.267c.026-.06.034-.092.037-.103a.6.6 0 0 0-.09-.252A4 4 0 0 0 6.6 2.8l-.01-.012a5 5 0 0 1-.37-.543A1.53 1.53 0 0 1 6 1.5c0-.188.065-.368.119-.494.059-.138.134-.274.202-.388a6 6 0 0 1 .253-.382l.025-.035A.5.5 0 0 1 7.4.8m3 0-.003.004-.014.019a4 4 0 0 0-.204.31 2 2 0 0 0-.141.267c-.026.06-.034.092-.037.103v.004a.6.6 0 0 0 .091.248c.075.133.178.272.308.445l.01.012c.118.158.26.347.37.543.112.2.22.455.22.745 0 .188-.065.368-.119.494a3 3 0 0 1-.202.388 5 5 0 0 1-.252.382l-.019.025-.005.008-.002.002A.5.5 0 0 1 9.6 4.2l.003-.004.014-.019a4 4 0 0 0 .204-.31 2 2 0 0 0 .141-.267c.026-.06.034-.092.037-.103a.6.6 0 0 0-.09-.252A4 4 0 0 0 9.6 2.8l-.01-.012a5 5 0 0 1-.37-.543A1.53 1.53 0 0 1 9 1.5c0-.188.065-.368.119-.494.059-.138.134-.274.202-.388a6 6 0 0 1 .253-.382l.025-.035A.5.5 0 0 1 10.4.8" />
+                </svg></li>
+            <!-- Ícone 3 -->
+            <li class="iconAnimation"><svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" fill="currentColor"
+                    class="bi bi-code" viewBox="0 0 16 16">
+                    <path
+                        d="M5.854 4.854a.5.5 0 1 0-.708-.708l-3.5 3.5a.5.5 0 0 0 0 .708l3.5 3.5a.5.5 0 0 0 .708-.708L2.707 8zm4.292 0a.5.5 0 0 1 .708-.708l3.5 3.5a.5.5 0 0 1 0 .708l-3.5 3.5a.5.5 0 0 1-.708-.708L13.293 8z" />
+                </svg></li>
+
+        </ul>
+    </section>
+
+    <!-- Seção soobre mim -->
+    <section id="Sobre">
+        <div class="box-glass">
+            <!-- Texto sobre mim -->
+            <h2>Sobre mim</h2>
+            <p>Sou apaixonado por tecnologia e gosto de aprender coisas novas todos os dias. Tenho facilidade em
+                insistir na resolução de problemas até encontrar a melhor solução, sempre buscando evoluir com cada
+                desafio.</p>
+
+            <p>Sou otimista, bem-humorado e acredito que a programação é uma forma de transformar ideias em realidade.
+                Atualmente estou estudando <strong>Java, HTML, CSS e Javascript</strong>, com foco em me tornar um
+                desenvolvedor backend e expandir meus conhecimentos para o desenvolvimento web.</p>
+
+            <p>Meu objetivo é crescer na área de tecnologia, contribuir com projetos que façam diferença e continuar
+                aprendendo constantemente.</p>
+        </div>
+    </section>
+    <!-- Seção de formação de cursos -->
+    <section id="Formacao">
+        <h2>Cursos</h2>
+        <div class="box-glass">
+            <!-- Curso Java -->
+            <div class="box-glass">
+                <!-- Link da thumbnail do curso -->
+                <a href="https://www.youtube.com/watch?v=VKjFuX91G5Q&list=PL62G310vn6nFIsOCC0H-C2infYgwm8SWW"
+                    target="_blank" rel="external" class="img-link">
+                    <img src="Imagens/hqdefault.jpg" alt="cursoDevDojo">
+                </a>
+                <h3>Curso de Java – DevDojo (YouTube)</h3>
+
+                <!-- Informações sobre o curso -->
+                <ul>
+                    <li>Instituição/Canal: YouTube – DevDojo</li>
+                    <li>Período: Ago/2025 – Presente (em andamento)</li>
+                </ul>
+
+                <!-- Botão de certificados -->
+                <div class="box-glass-CertifJava">
+                    <p>Certificados</p>
+                </div>
+
+                <!-- Alerta que aparece quando não tem certificado -->
+                <div class="certificado-alert hidden">
+                    <div class="alert-content">
+                        <div class="alert-icon">⚠</div>
+                        <p>Não há certificados, mas com certeza terá no futuro!</p>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <!-- Curso HTML, CSS e JS -->
+            <div class="box-glass">
+                <!-- Link da thumbnail do curso -->
+                <a href="https://www.youtube.com/watch?v=Ejkb_YpuHWs&list=PLHz_AreHm4dkZ9-atkcmcBaMZdmLHft8n"
+                    target="_blank" rel="external" class="img-link">
+                    <img src="Imagens/hqdefault (1).jpg" alt="cursoGuanabara">
+
+                </a>
+
+                <h3>Curso de HTML, CSS e JavaScript – Curso em Vídeo (Guanabara)</h3>
+
+                <ul>
+                    <li>Instituição/Canal: YouTube – Curso em Vídeo (Guanabara)</li>
+                    <li>Período: Ago/2025 – Presente (em andamento)</li>
+                </ul>
+                <div class="box-glass-Certif">
+                    <p>Certificados</p>
+                </div>
+
+                <div class="certificado-alert hidden">
+                    <div class="alert-content">
+                        <div class="alert-icon">⚠</div>
+                        <p>Não há certificados, mas com certeza terá no futuro!</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- Faculdade -->
+            <div class="box-glass-facu">
+                <img src="Imagens/pexels-luis-gomes-166706-546819.jpg" alt="faculdade">
+                <h3>Análise e Desenvolvimento de Sistemas – EAD</h3>
+                <ul>
+                    <li>Instituição: Faculdade Uninter</li>
+                    <li>Modalidade: EAD</li>
+                    <li>Período:Cursando o 2º período-Previsão de conclusão: Dezembro/2026 – Presente</li>
+                    <li>Graduação em Análise e Desenvolvimento de Sistemas, com foco em backend e web. O curso é voltado
+                        para o desenvolvimento de soluções tecnológicas, utilizando metodologias ágeis e práticas atuais
+                        de
+                        mercado, envolvendo projetos práticos que simulam demandas reais da área de tecnologia.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+
+    </section>
+    <!-- Seção de contato -->
+    <section id="Contato">
+        <h2>Contato</h2>
+
+        <div class="box-glass-contact">
+            <ul>
+                <!-- Cada item é um link para redes sociais -->
+                <li class="contact-item">
+                    <a href="https://www.instagram.com/gbssousa7?igsh=MWp5MHZibWE0M3ZkcA==" target="_blank">
+                        <!-- Instagram -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 
+                                 4 4 0 0 1 16 11.37z" />
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                        </svg>
+                        Instagram
+                    </a>
+                </li>
+
+                <li class="contact-item">
+                    <a href="https://www.linkedin.com/in/gabriel-sousa-818282363?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                        target="_blank">
+                        <!-- LinkedIn -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2
+                                 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect x="2" y="9" width="4" height="12" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                        LinkedIn
+                    </a>
+                </li>
+
+                <li class="contact-item">
+                    <a href="https://wa.me/5585987183805" target="_blank">
+                        <!-- WhatsApp -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21.8 12.1c0 5.4-4.4 9.8-9.8 9.8-1.7 0-3.3-.5-4.7-1.3l-5.3 
+                                 1.7 1.7-5.2c-.9-1.5-1.4-3.1-1.4-5 
+                                 0-5.4 4.4-9.8 9.8-9.8s9.7 4.4 9.7 9.8z" />
+                            <path
+                                d="M15.1 14.7c-.2 0-.4-.1-.6-.1-.3-.1-.6-.2-.8-.4s-.5-.5-.7-.8c-.2-.3-.3-.6-.5-.9s-.3-.6-.5-.8c-.2-.3-.3-.6-.3-.9 
+                                 0-.2 0-.4.1-.6s.2-.3.3-.4c.1-.1.2-.1.4-.1h.3c.1 0 .2 0 .2.1s.3.4.3.4.1.2.2.3.1.2.2.3.2.2.2.3c.1.1.1.2.2.3.1.1.1.1.1.2s0 .2-.1.3-.2.2-.3.3-.2.2-.3.3c-.1.1-.1.1-.2.2 0 0 0 .1 0 .2z" />
+                        </svg>
+                        WhatsApp
+                    </a>
+                </li>
+
+                <li class="contact-item">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gabrielsousa7716@gmail.com" target="_blank">
+                        <!-- Email -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16v16H4z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        Email
+                    </a>
+                </li>
+
+                <li class="contact-item">
+                    <a href="https://github.com/Gabriel97779" target="_blank">
+                        <!-- GitHub -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 19c-4.3 1.4-4.3-2.4-6-2.9" />
+                            <path d="M15 22v-3.9a3.3 3.3 0 0 0-.9-2.5 
+                                 3 3 0 0 0 .1-2.3c-2.5-.3-5.2-1.2-5.2-5.4 
+                                 0-1.2.4-2.2 1.1-3 
+                                 -.1-.3-.5-1.5.1-3 
+                                 0 0 .9-.3 3 1.1a10.5 
+                                 10.5 0 0 1 5.5 0c2.1-1.4 
+                                 3-1.1 3-1.1.6 1.5.2 2.7.1 
+                                 3 .7.8 1.1 1.8 1.1 3 
+                                 0 4.2-2.7 5.1-5.2 5.4 
+                                 .2.2.4.6.5 1.2.1.6.2 1.3.2 2V22" />
+                        </svg>
+                        GitHub
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Seção de projetos -->
+    <section id="Projeto">
+        <h2>Projetos</h2>
+        <div id="projects-container">
+            <!-- Projeto 1 -->
+            <div class="projects">
+                <a href="https://github.com/Gabriel97779/Portifolio-gabriel/tree/d914a30aa668436a9da6337b683c1631ef45999c/projetos-java/projeto1/reserva-cinema"
+                    target="_blank"><img src="Imagens/pexels-danny-meneses-340146-943096.jpg" alt="Projeto 1"></a>
+                <div class="info">
+                    <h3>Sistemas de Reservas de cinema</h3>
+                    <p>Sistema em Java que simula reservas de ingressos de cinema.
+                        Permite cadastrar filmes, controlar assentos disponíveis e registrar reservas de um ou mais
+                        compradores. Demonstra o uso de POO, sobrecarga de métodos e construtores.</p>
+                </div>
+            </div>
+            <!-- Projeto 2 -->
+            <div class="projects">
+                <a href="https://github.com/Gabriel97779/Portifolio-gabriel/tree/d914a30aa668436a9da6337b683c1631ef45999c/projetos-java/projeto2/associacao-disciplinas"
+                    target="_blank"><img src="Imagens/pexels-luis-gomes-166706-546819.jpg" alt="Projeto 2"></a>
+                <div class="info">
+                    <h3>Gerenciador de Disciplinas e Professores</h3>
+                    <p>Aplicação em Java que associa disciplinas a múltiplos professores. O programa cria e exibe aulas
+                        com base nas disciplinas e seus respectivos docentes, demonstrando o uso de arrays de objetos,
+                        encapsulamento e relacionamento entre classes na Programação Orientada a Objetos.</p>
+                </div>
+            </div>
+            <!-- Projeto 3 -->
+            <div class="projects">
+                <a href="https://github.com/Gabriel97779/Portifolio-gabriel/tree/d914a30aa668436a9da6337b683c1631ef45999c/projetos-java/projeto3/sistema-pedidos"
+                    target="_blank"> <img src="Imagens/pexels-pixabay-270557.jpg" alt="Projeto 3"></a>
+                <div class="info">
+                    <h3>Sistema de Pedido e Produtos</h3>
+                    <p>Aplicação em Java que simula a criação e gerenciamento de pedidos de produtos.
+                        Cada pedido possui um número automático e contém uma lista de produtos associados, que sabem a
+                        qual pedido pertencem. O projeto demonstra o uso de relacionamento entre classes, arrays de
+                        objetos, blocos estáticos e
+                        de instância, além de aplicar conceitos de POO na prática.</p>
+                </div>
+            </div>
+            <!-- Projeto 4 -->
+            <div class="projects">
+                <a href="https://github.com/Gabriel97779/Portifolio-gabriel/tree/d914a30aa668436a9da6337b683c1631ef45999c/projetos-web/projeto1/portifolio-prototype"
+                    target="_blank"><img src="Imagens/image-project.png" alt="Projeto 4"></a>
+                <div class="info">
+                    <h3>Site de Portifólio Pessoal</h3>
+                    <p>Website desenvolvido como trabalho acadêmico para apresentar projetos e habilidades em
+                        desenvolvimento.O site foi criado com HTML, CSS e JavaScript, possuindo uma interface responsiva
+                        e organizada em
+                        seções como sobre mim, projetos e contato.
+                        O objetivo do projeto foi aplicar conceitos de estruturação de páginas web, estilização com CSS
+                        e boas práticas de design, além de servir como vitrine para os trabalhos desenvolvidos durante o
+                        curso.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Início do JavaScript -->
+    <script>
+        // Seleciona todos os links do menu
+        const menuLinks = document.querySelectorAll('.menu li a');
+
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                // remove a classe de todos
+                menuLinks.forEach(l => l.classList.remove('active'));
+                // adiciona só no clicado
+                link.classList.add('active');
+            });
+        });
+        // Frases que mudam automaticamente
+        const frases = [
+            "Estudante de Desenvolvimento Backend em Java",
+            "Aspirante a Desenvolvedor Web",
+            "Em formação para Desenvolvedor Java e Web"
+        ];
+
+        let index = 0;
+        const fraseElemento = document.getElementById("fraseEspecial");
+        // Função para trocar a frase
+        function trocarFrase() {
+            fraseElemento.textContent = frases[index];
+            index = (index + 1) % frases.length;
+        }
+
+        // Mostra a primeira frase imediatamente
+        trocarFrase();
+
+        // Troca a cada 5 segundos
+        setInterval(trocarFrase, 5000);
+
+
+        // Faz o aviso aparecer apenas no curso clicado
+        document.querySelectorAll('.box-glass-Certif, .box-glass-CertifJava').forEach(botao => {
+            botao.addEventListener('click', () => {
+                const alerta = botao.parentElement.querySelector('.certificado-alert');
+                alerta.classList.add('show');
+
+                setTimeout(() => {
+                    alerta.classList.remove('show');
+                }, 3000);
+            });
+        });
+
+    </script>
+
+</body>
+
+</html>
